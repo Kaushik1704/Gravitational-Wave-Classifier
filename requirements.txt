@@ -1,0 +1,19 @@
+# GW Signal Classifier — Dependencies
+# Install: pip install -r requirements.txt
+
+numpy>=1.24
+scipy>=1.11          # bandpass, welch, spectrogram, zoom
+matplotlib>=3.7
+h5py>=3.9            # GWOSC HDF5 loading (strain/Strain, meta/, quality/)
+Pillow>=10.0
+scikit-learn>=1.3
+tensorflow>=2.13     # or tensorflow-cpu for CPU-only
+
+# Optional — Q-transform via GWpy (higher-fidelity spectrograms)
+# gwpy>=3.0.5
+
+# Optional — matched-filter validation
+# pycbc>=2.2.0
+
+# Optional — GPU acceleration
+# tensorflow[and-cuda]
