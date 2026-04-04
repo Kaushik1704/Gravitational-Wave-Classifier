@@ -1,5 +1,5 @@
 # Gravitational Wave Signal Classifier
-### Deep Learning Pipeline · BTech Final Year Research Project
+#
 
 ---
 
