@@ -1,8 +1,6 @@
 # Gravitational Wave Signal Classifier
 #
 
----
-
 ## What's New — Updated for Real GWOSC Data
 
 This version is **fully grounded** in the real HDF5 file structure confirmed
